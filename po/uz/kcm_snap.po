@@ -1,0 +1,247 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_snap\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/snapbackend.cpp:287
+#, kde-format
+msgid "No error"
+msgstr "Xatolik yöq"
+
+#: src/snapbackend.cpp:290
+#, kde-format
+msgid "Unknown error occurred"
+msgstr "Nomaʼlum xatolik yuz berdi"
+
+#: src/snapbackend.cpp:293
+#, kde-format
+msgid "Not able to connect to snapd"
+msgstr "snapdʼga ulanib bölmadi"
+
+#: src/snapbackend.cpp:296
+#, kde-format
+msgid "An error occurred while writing to snapd"
+msgstr "snapdʼga yozişda xatolik yuz berdi"
+
+#: src/snapbackend.cpp:299
+#, kde-format
+msgid "An error occurred while reading from snapd"
+msgstr "snapdʼdan öqişda xatolik yuz berdi"
+
+#: src/snapbackend.cpp:302
+#, kde-format
+msgid "Snapd did not understand the request that was sent"
+msgstr "Snapd yuborilgan sörovni tuşunmadi"
+
+#: src/snapbackend.cpp:305
+#, kde-format
+msgid "The response received from snapd was not understood"
+msgstr "snapdʼdan olingan javob tuşunarsiz"
+
+#: src/snapbackend.cpp:308
+#, kde-format
+msgid "The requested operation requires super user password"
+msgstr "Söralgan amal super-foydalanuvçi parolini talab qiladi"
+
+#: src/snapbackend.cpp:311
+#, kde-format
+msgid "The provided super user password is invalid"
+msgstr "Kiritilgan super-foydalanuvçi paroli notöğri"
+
+#: src/snapbackend.cpp:314
+#, kde-format
+msgid "Login requires a two-factor code"
+msgstr "Kiriş ikki bosqiçli tasdiqlaş kodini talab qiladi"
+
+#: src/snapbackend.cpp:317
+#, kde-format
+msgid "The two-factor code provided at login is invalid"
+msgstr "Kirişda kiritilgan ikki bosqiçli tasdiqlaş kodi notöğri"
+
+#: src/snapbackend.cpp:320
+#, kde-format
+msgid "This user account is not permitted to perform the requested operation"
+msgstr "Uşbu foydalanuvçi hisobiga söralgan amalni bajarişga ruxsat berilmagan"
+
+#: src/snapbackend.cpp:323
+#, kde-format
+msgid "An unspecified error occurred while communicating with snapd"
+msgstr "snapd bilan aloqa qilişda aniqlanmagan xatolik yuz berdi"
+
+#: src/snapbackend.cpp:326
+#, kde-format
+msgid "This user has not accepted the store’s terms of service"
+msgstr "Bu foydalanuvçi dökondan foydalaniş şartlarini qabul qilmagan"
+
+#: src/snapbackend.cpp:329
+#, kde-format
+msgid "This user has not configured a payment method"
+msgstr "Bu foydalanuvçi tölov usulini sozlamagan"
+
+#: src/snapbackend.cpp:332
+#, kde-format
+msgid "This user has had their payment method declined by the payment provider"
+msgstr "Bu foydalanuvçining tölov usuli tölov provayderi tomonidan rad etilgan"
+
+#: src/snapbackend.cpp:335
+#, kde-format
+msgid "The requested snap is already installed"
+msgstr "Söralgan snap allaqaçon örnatilgan"
+
+#: src/snapbackend.cpp:338
+#, kde-format
+msgid "The requested snap is not installed"
+msgstr "Söralgan snap örnatilmagan"
+
+#: src/snapbackend.cpp:341
+#, kde-format
+msgid "No update is available for this snap"
+msgstr "Bu snap uçun yangilaniş mavjud emas"
+
+#: src/snapbackend.cpp:344
+#, kde-format
+msgid "Provided password is not valid"
+msgstr "Kiritilgan parol notöğri"
+
+#: src/snapbackend.cpp:347
+#, kde-format
+msgid "This snap needs to be installed using devmode"
+msgstr "Bu snap devmode rejimida örnatilişi kerak"
+
+#: src/snapbackend.cpp:350
+#, kde-format
+msgid "This snap needs to be installed using classic mode"
+msgstr "Bu snap classic rejimida örnatilişi kerak"
+
+#: src/snapbackend.cpp:353
+#, kde-format
+msgid "A classic system is required to install this snap"
+msgstr "Bu snapʼni örnatiş uçun classic tizim talab qilinadi"
+
+#: src/snapbackend.cpp:356
+#, kde-format
+msgid "Operation was cancelled"
+msgstr "Amal bekor qilindi"
+
+#: src/snapbackend.cpp:359
+#, kde-format
+msgid "A bad query was provided"
+msgstr "Notöğri sörov berildi"
+
+#: src/snapbackend.cpp:362
+#, kde-format
+msgid "A timeout occurred during the request"
+msgstr "Sörov davomida kutiş vaqti tugadi"
+
+#: src/snapbackend.cpp:365
+#, kde-format
+msgid "The requested snap couldn’t be found"
+msgstr "Söralgan snap topilmadi"
+
+#: src/snapbackend.cpp:368
+#, kde-format
+msgid "The requested snap is not in the store"
+msgstr "Söralgan snap dökonda mavjud emas"
+
+#: src/snapbackend.cpp:371
+#, kde-format
+msgid "Authentication was cancelled by the user"
+msgstr "Autentifikatsiya foydalanuvçi tomonidan bekor qilindi"
+
+#: src/snapbackend.cpp:374
+#, kde-format
+msgid "Snap not compatible with classic mode"
+msgstr "Snap classic rejimi bilan mos emas"
+
+#: src/snapbackend.cpp:377
+#, kde-format
+msgid "Requested snap revision not available"
+msgstr "Söralgan snap versiyasi mavjud emas"
+
+#: src/snapbackend.cpp:380
+#, kde-format
+msgid "Requested snap channel not available"
+msgstr "Söralgan snap kanali mavjud emas"
+
+#: src/snapbackend.cpp:383
+#, kde-format
+msgid "The given snap or directory does not look like a snap"
+msgstr "Berilgan snap yoki jild snapʼga öxşamaydi"
+
+#: src/snapbackend.cpp:386
+#, kde-format
+msgid "A hostname failed to resolve during the request"
+msgstr "Sörov davomida xost nomini aniqlab bölmadi"
+
+#: src/snapbackend.cpp:389
+#, kde-format
+msgid "A requested configuration option is not set"
+msgstr "Söralgan konfiguratsiya parametri örnatilmagan"
+
+#: src/snapbackend.cpp:392
+#, kde-format
+msgid "The requested app couldn't be found"
+msgstr "Söralgan ilova topilmadi"
+
+#: src/snapbackend.cpp:395
+#, kde-format
+msgid "No snap revision on specified architecture"
+msgstr "Körsatilgan arxitektura uçun snap versiyasi yöq"
+
+#: src/snapbackend.cpp:398
+#, kde-format
+msgid "The requested operation would conflict with currently ongoing change"
+msgstr "Söralgan amal hozirda davom etayotgan özgariş bilan ziddiyatga kiradi"
+
+#: src/snapbackend.cpp:401
+#, kde-format
+msgid "The requested interface has not changed"
+msgstr "Söralgan interfeys özgarmagan"
+
+#: src/snapbackend.cpp:404
+#, kde-format
+msgid "Unknown error code"
+msgstr "Nomaʼlum xatolik kodi"
+
+#: src/ui/ErrorDialog.qml:18
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: src/ui/main.qml:28
+#, kde-format
+msgid "Snap Applications"
+msgstr "Snap ilovalari"
+
+#: src/ui/main.qml:49
+#, kde-format
+msgid "Install snaps to change the permissions"
+msgstr "Ruxsatlarni özgartiriş uçun snapʼlarni örnating"
+
+#: src/ui/permissions.qml:20
+#, kde-format
+msgid "Permissions"
+msgstr "Ruxsatlar"
+
+#: src/ui/permissions.qml:20
+#, kde-format
+msgid "Permissions for %1"
+msgstr "%1 uçun ruxsatlar"
+
+#: src/ui/permissions.qml:24
+#, kde-format
+msgid "Select an application from the list to view its permissions here"
+msgstr "Ruxsatlarini şu yerda köriş uçun röyxatdan ilovani tanlang"
