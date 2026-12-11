@@ -41,12 +41,12 @@ msgstr "Notikusi kļūda, rakstot uz „snapd“"
 #: src/snapbackend.cpp:299
 #, kde-format
 msgid "An error occurred while reading from snapd"
-msgstr "Notiku kļūda, mēģinot lasīt no „snapd“"
+msgstr "Notikusi kļūda, mēģinot lasīt no „snapd“"
 
 #: src/snapbackend.cpp:302
 #, kde-format
 msgid "Snapd did not understand the request that was sent"
-msgstr "„Snapd“ nesaprata nosūtītu pieprasījumu"
+msgstr "„Snapd“ nesaprata nosūtīto pieprasījumu"
 
 #: src/snapbackend.cpp:305
 #, kde-format
@@ -56,17 +56,17 @@ msgstr "No „snapd“ saņemtā atbilde nav saprasta"
 #: src/snapbackend.cpp:308
 #, kde-format
 msgid "The requested operation requires super user password"
-msgstr "Pieprasītā darbība pieprasa lietotāja paroli"
+msgstr "Pieprasītajai darbībai nepieciešama superlietotāja parole"
 
 #: src/snapbackend.cpp:311
 #, kde-format
 msgid "The provided super user password is invalid"
-msgstr "Sniegtā lietotāja parole ir nederīga"
+msgstr "Norādītā superlietotāja parole ir nederīga"
 
 #: src/snapbackend.cpp:314
 #, kde-format
 msgid "Login requires a two-factor code"
-msgstr "Divfaktoru autentifikācija pieprasa ierakstīšanos"
+msgstr "Ierakstīšanās prasa divfaktoru kodu"
 
 #: src/snapbackend.cpp:317
 #, kde-format
@@ -92,7 +92,7 @@ msgstr "Lietotājs nav piekritis veikala noteikumiem"
 #: src/snapbackend.cpp:329
 #, kde-format
 msgid "This user has not configured a payment method"
-msgstr "Lietotājs nav konfigurācijas apmaksas veidu"
+msgstr "Lietotājs nav konfigurējis apmaksas veidu"
 
 #: src/snapbackend.cpp:332
 #, kde-format
@@ -134,7 +134,7 @@ msgstr "Šī „snap“ pakotne ir instalējama klasiskajā režīmā"
 #: src/snapbackend.cpp:353
 #, kde-format
 msgid "A classic system is required to install this snap"
-msgstr "Lai instalēto šo „snap“ pakotni, nepieciešama klasiskā sistēma"
+msgstr "Lai instalētu šo „snap“ pakotni, nepieciešama klasiskā sistēma"
 
 #: src/snapbackend.cpp:356
 #, kde-format
