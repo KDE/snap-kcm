@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: snap-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-07-28 21:17+0300\n"
+"PO-Revision-Date: 2026-12-24 17:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/snapbackend.cpp:287
 #, kde-format
@@ -186,7 +186,7 @@ msgstr "Verilen Snap veya dizin bir Snap gibi görünmüyor"
 #: src/snapbackend.cpp:386
 #, kde-format
 msgid "A hostname failed to resolve during the request"
-msgstr "İstek sırasında bir makine adı çözülemedi"
+msgstr "İstek sırasında bir ana bilgisayar adı çözülemedi"
 
 #: src/snapbackend.cpp:389
 #, kde-format
