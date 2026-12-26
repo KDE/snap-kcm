@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the snap-kcm package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: snap-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2025-05-04 17:36+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -66,13 +67,13 @@ msgstr "Norādītā superlietotāja parole ir nederīga"
 #: src/snapbackend.cpp:314
 #, kde-format
 msgid "Login requires a two-factor code"
-msgstr "Ierakstīšanās prasa divfaktoru kodu"
+msgstr "Pierakstīšanās prasa divfaktoru kodu"
 
 #: src/snapbackend.cpp:317
 #, kde-format
 msgid "The two-factor code provided at login is invalid"
 msgstr ""
-"Ierakstīšanās laikā norādītais divfaktoru autentifikācijas kods ir nederīgs"
+"Pierakstīšanās laikā norādītais divfaktoru autentifikācijas kods ir nederīgs"
 
 #: src/snapbackend.cpp:320
 #, kde-format
@@ -199,7 +200,7 @@ msgstr "Nav iestatīta nepieciešama konfigurācijas opcija"
 #: src/snapbackend.cpp:392
 #, kde-format
 msgid "The requested app couldn't be found"
-msgstr "Pieprasītā programma nav atrasta"
+msgstr "Pieprasītā lietotne nav atrasta"
 
 #: src/snapbackend.cpp:395
 #, kde-format
@@ -229,7 +230,7 @@ msgstr "Kļūda"
 #: src/ui/main.qml:28
 #, kde-format
 msgid "Snap Applications"
-msgstr "„Snap“ programmas"
+msgstr "„Snap“ lietotnes"
 
 #: src/ui/main.qml:49
 #, kde-format
@@ -249,7 +250,7 @@ msgstr "„%1“ atļaujas"
 #: src/ui/permissions.qml:24
 #, kde-format
 msgid "Select an application from the list to view its permissions here"
-msgstr "Lai redzētu programmas atļaujas, atlasiet to sarakstā"
+msgstr "Lai redzētu lietotnes atļaujas, atlasiet to sarakstā"
 
 #~ msgid "Launch"
 #~ msgstr "Palaist"
