@@ -29,17 +29,17 @@ msgstr "Nomaʼlum xatolik yuz berdi"
 #: src/snapbackend.cpp:293
 #, kde-format
 msgid "Not able to connect to snapd"
-msgstr "snapdʼga ulanib bölmadi"
+msgstr "snapdga ulanib bölmadi"
 
 #: src/snapbackend.cpp:296
 #, kde-format
 msgid "An error occurred while writing to snapd"
-msgstr "snapdʼga yozişda xatolik yuz berdi"
+msgstr "snapdga yozişda xatolik yuz berdi"
 
 #: src/snapbackend.cpp:299
 #, kde-format
 msgid "An error occurred while reading from snapd"
-msgstr "snapdʼdan öqişda xatolik yuz berdi"
+msgstr "snapddan öqişda xatolik yuz berdi"
 
 #: src/snapbackend.cpp:302
 #, kde-format
@@ -49,7 +49,7 @@ msgstr "Snapd yuborilgan sörovni tuşunmadi"
 #: src/snapbackend.cpp:305
 #, kde-format
 msgid "The response received from snapd was not understood"
-msgstr "snapdʼdan olingan javob tuşunarsiz"
+msgstr "snapddan olingan javob tuşunarsiz"
 
 #: src/snapbackend.cpp:308
 #, kde-format
@@ -129,7 +129,7 @@ msgstr "Bu snap classic rejimida örnatilişi kerak"
 #: src/snapbackend.cpp:353
 #, kde-format
 msgid "A classic system is required to install this snap"
-msgstr "Bu snapʼni örnatiş uçun classic tizim talab qilinadi"
+msgstr "Bu snapni örnatiş uçun classic tizim talab qilinadi"
 
 #: src/snapbackend.cpp:356
 #, kde-format
@@ -179,7 +179,7 @@ msgstr "Söralgan snap kanali mavjud emas"
 #: src/snapbackend.cpp:383
 #, kde-format
 msgid "The given snap or directory does not look like a snap"
-msgstr "Berilgan snap yoki jild snapʼga öxşamaydi"
+msgstr "Berilgan snap yoki jild snapga öxşamaydi"
 
 #: src/snapbackend.cpp:386
 #, kde-format
@@ -229,7 +229,7 @@ msgstr "Snap ilovalari"
 #: src/ui/main.qml:49
 #, kde-format
 msgid "Install snaps to change the permissions"
-msgstr "Ruxsatlarni özgartiriş uçun snapʼlarni örnating"
+msgstr "Ruxsatlarni özgartiriş uçun snaplarni örnating"
 
 #: src/ui/permissions.qml:20
 #, kde-format
